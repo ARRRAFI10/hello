@@ -2,7 +2,7 @@
   "name": "shiritori-game",
   "version": "1.0.0",
   "description": "A MERN stack Shiritori word game for two players",
-  "main": "server/server.js",
+  "main": "client/src/index.js",
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "server": "cd server && npm run dev",
